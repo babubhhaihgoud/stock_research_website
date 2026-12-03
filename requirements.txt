@@ -1,0 +1,9 @@
+streamlit>=1.36.0
+pandas>=2.1.0
+numpy>=1.26.0
+plotly>=5.22.0
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=5.2.0
+# Note: Install your existing Flattrade Python package (NorenRestApiPy_Flattrade)
+# in the same Python environment if it is not already installed.
